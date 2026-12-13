@@ -40,6 +40,21 @@ title-block-banner: false
 
 <ul class="list-group list-group-flush">
   <li class="list-group-item">
+    <strong>Public insensitivity to the Paris temperature targets.</strong>
+    <br><em>PNAS Nexus</em>, 5(12), pgag378 (2026).<br>
+    <span class="text-muted"><strong>Xia, Z.</strong>; Dubey, R.; Constantino, S. M.</span>
+  </li>
+  <li class="list-group-item">
+    <strong>A meta-analysis of the real-world impact of carbon labeling on consumer choices.</strong>
+    <br><em>PNAS Nexus</em>, pgag423 (2026). <span class="badge bg-secondary">Accepted manuscript</span><br>
+    <span class="text-muted"><strong>Xia, Z.</strong>; Ding, J.; Geiger, N.; Ye, J.; Zhang, C.; Bai, T.; Constantino, S. M.; Nielsen, K. S.</span>
+  </li>
+  <li class="list-group-item">
+    <strong>Air Quality Compensation and Corporate Market Power: A Dual Perspective From Costs and Prices.</strong>
+    <br><em>Sage Open</em>, 16(4), 21582440261506715 (2026).<br>
+    <span class="text-muted">Liang, H.; Zhong, Y.; Liu, Z.; <strong>Xia, Z.</strong></span>
+  </li>
+  <li class="list-group-item">
     <strong>Accelerating Medical Systematic Reviews With Large Language Models: Performance, Consistency, and Potential Issues.</strong>
     <br><em>Journal of Evidence-Based Medicine</em>, e70207 (2026). <span class="badge bg-secondary">Letter</span><br>
     <span class="text-muted">Hu, B.; <strong>Xia, Z.</strong>; Geng, L.</span>
@@ -264,6 +279,11 @@ title-block-banner: false
 ### Consortia (selected)
 
 <ul class="list-group list-group-flush">
+  <li class="list-group-item">
+    <strong>Think political leader - think he or she? A multi-country test of a gender-fair language intervention to reduce gendered leadership stereotypes.</strong>
+    <br><em>The Leadership Quarterly</em>, 37(6), 101991 (2026).<br>
+    <span class="text-muted">Peters, K.; Jeftić, A.; Ballard, T.; Zhou, S.; Steffens, N. K.; Inceoglu, I.; Ryan, M. K.; ...; <strong>Xia, Z.</strong>; ...; Ziółkowski, A.</span>
+  </li>
   <li class="list-group-item">
     <strong>Academics are accurate at predicting the effectiveness of climate action interventions for outcomes with more recent scientific investigation.</strong>
     <br><span class="text-muted">Consortium publication.</span>
