@@ -17,7 +17,7 @@ title-block-banner: false
 - **Growing climate change risk concerns with rising regional disparities in China.** <span class="badge bg-light text-dark">npj Climate Action (2025)</span>  
   **Xia, Z.\***, Ye, J., Debnath, R., Dong, X., Xie, J., Xu, M., … & Liu, M.
 
-- **Public insensitivity to the Paris temperature targets.** <span class="badge bg-light text-dark">PNAS Nexus (2026)</span>  
+- **Public insensitivity to the Paris temperature targets.** <span class="badge bg-light text-dark">PNAS Nexus (2026)</span>\
   **Xia, Z.**, Dubey, R., & Constantino, S. M.
 
 - **Digital Interventions for A Sustainable Future.** <span class="badge bg-light text-dark">Nature Reviews Psychology (2022)</span> 
