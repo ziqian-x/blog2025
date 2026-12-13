@@ -17,8 +17,8 @@ title-block-banner: false
 - **Growing climate change risk concerns with rising regional disparities in China.** <span class="badge bg-light text-dark">npj Climate Action (2025)</span>  
   **Xia, Z.\***, Ye, J., Debnath, R., Dong, X., Xie, J., Xu, M., … & Liu, M.
 
-- **Promoting plant-based diet in China: testing health, environmental and animal-welfare messages.** <span class="badge bg-light text-dark">Sustainable Production & Consumption (2025)</span>  
-  Shi, K., **Xia, Z.\***, Gu, H., & Nisa, C. <span class="badge bg-secondary">Co-first</span>
+- **Public insensitivity to the Paris temperature targets.** <span class="badge bg-light text-dark">PNAS Nexus (2026)</span>  
+  **Xia, Z.**, Dubey, R., & Constantino, S. M.
 
 - **Digital Interventions for A Sustainable Future.** <span class="badge bg-light text-dark">Nature Reviews Psychology (2022)</span> 
   <span class="badge bg-secondary">Commentary</span><br>
@@ -46,7 +46,7 @@ title-block-banner: false
   </li>
   <li class="list-group-item">
     <strong>A meta-analysis of the real-world impact of carbon labeling on consumer choices.</strong>
-    <br><em>PNAS Nexus</em>, pgag423 (2026). <span class="badge bg-secondary">Accepted manuscript</span><br>
+    <br><em>PNAS Nexus</em>, pgag423 (2026).<br>
     <span class="text-muted"><strong>Xia, Z.</strong>; Ding, J.; Geiger, N.; Ye, J.; Zhang, C.; Bai, T.; Constantino, S. M.; Nielsen, K. S.</span>
   </li>
   <li class="list-group-item">
